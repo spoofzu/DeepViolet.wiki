@@ -2,6 +2,7 @@
 
 ##FAQ
 **How do I report bugs?**
+
 Run the command line version of DeepViolet with the following command line options.
 Step 1) java -jar dvCMD.jar -d -d2 -serverurl https://hostname.com/ > hostname.txt
 Step 2) Open a [New Issue](https://github.com/spoofzu/DeepViolet/issues) GitHub issue in the DeepViolet project.
