@@ -1,5 +1,9 @@
 #Welcome to the DeepViolet wiki!
 
+**DeepViolet Documentation**
+
+[JavaDocs](https://spoofzu.github.io/DeepViolet/)
+
 ##FAQ
 **How do I report bugs?**  
 Run the command line version of DeepViolet with the following command line options.  
