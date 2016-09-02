@@ -12,7 +12,7 @@
 The following command line produces the same report but specifies each report section individually.  Including less sections increases the speed of the scan.<br/>
 <code>java -jar dvCMD.jar -serverurl https://www.github.com/ -s thrcisn</code>
 
-The following command line produces exports the certificate on www.github.com to a PEM encoded file for offline use.
+The following command line exports the certificate on www.github.com to a PEM encoded file for offline use.
 <code>java -jar dvCMD.jar -serverurl https://www.github.com/ -wc ~/milton/DeepViolet/github.pem</code><br/>
 
 Conversely the following command line reads a PEM encoded certificate and generates a report ('s' option) by default.  Note: the -rc option is mututually exclusive with other options.  The primary reason is that -rc is an offline reporting function.  Whereas other options are applicable for online servers.<br/>
