@@ -12,4 +12,4 @@ G6) Please create [Issues](https://github.com/spoofzu/DeepViolet/issues) for all
 
 G7) Check in code that is cleaner than you checked out, aka 'Clean Code' ([http://www.cleancoders.com/](http://www.cleancoders.com/))
 
-Development Rules & Guildelines developed from those provided for the OWASP ZAP project.
+_Development Rules & Guidelines developed from those provided for the [OWASP ZAP project](https://github.com/zaproxy/zaproxy/wiki/DevGuidelines)._
