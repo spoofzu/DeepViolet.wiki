@@ -1,4 +1,4 @@
-**To Build from Source**
+**To Build from Source Using Maven**
 ```
 mvn clean 
 mvn compile assembly:assembly -DdescriptorId=jar-with-dependencies
@@ -8,7 +8,4 @@ The output of the build process are two DeepViolet API JAR files.  DeepViolet-\*
 ```
      mvn javadoc:javadoc
 ```
-Unless you change the default location the output of the JavaDoc build process is located in
-```
-     project target/sites/apidocs/
-```
+Unless you change the default location the output of the JavaDoc build process is located within your project folder, `<project target>/sites/apidocs/`
