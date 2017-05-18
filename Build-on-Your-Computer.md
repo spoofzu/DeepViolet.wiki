@@ -3,7 +3,7 @@
 mvn clean 
 mvn compile assembly:assembly -DdescriptorId=jar-with-dependencies
 ```
-The output of the build process are two DeepViolet API JAR files.  DeepViolet-*-SNAPSHOT.jar is a binary containing the DeepViolet project code only.  DeepViolet-*-dependencies.jar also includes the DeepViolet project dependencies.  Choose the best jar for your project or the last if you are not sure where to begin.<p/>
+The output of the build process are two DeepViolet API JAR files.  DeepViolet-\*-SNAPSHOT.jar is a binary containing the DeepViolet project code only.  DeepViolet-\*-dependencies.jar also includes the DeepViolet project dependencies.  Choose the best jar for your project or the last if you are not sure where to begin.<p/>
 **To Build JavaDocs**
 ```
      mvn javadoc:javadoc
