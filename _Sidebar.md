@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Sample Output](Sample)
 * [Development](Development)
   * [Requirements](https://github.com/spoofzu/DeepViolet/wiki/Requirements)
   * [Build on Your Computer](https://github.com/spoofzu/DeepViolet/wiki/Build-on-Your-Computer)
