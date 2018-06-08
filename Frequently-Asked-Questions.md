@@ -1,9 +1,5 @@
-How do I report bugs?
-Run the command line version of DeepViolet with the following command line options.
-Step 1) java -jar dvCMD.jar -d -d2 -serverurl https://hostname.com/ > hostname.txt
-Step 2) Open a New Issue GitHub issue in the DeepViolet project.
-Step 3) Include your explanation of the problem. Attach the output from Step 1 to your issue.
-*If DeepViolet will not run at all then include: description of the problem, version of Java, and anything else you think could be helpful.
+## F1 - How do I report bugs?
+Navigate to the [Issues](https://github.com/spoofzu/DeepViolet/issues) tab and click the New Issue button.
 
-How do I suggest features?
-Open a New Issue and include your suggestion.
+## F2 - How do I suggest features?
+Same as bugs, navigate to the [Issues](https://github.com/spoofzu/DeepViolet/issues) tab and click the New Issues button.
