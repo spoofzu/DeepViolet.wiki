@@ -9,7 +9,7 @@ Build id: 20180405-1200`
 ## Maven
 
 ```
-Apache Maven 3.5.3 (3383c37e1f9e9b3bc3df5050c29c8aff9f295297; 2018-02-24T11:49:05-08:00)
+Apache Maven 3.5.3
 ```
 
 ## Java Version
