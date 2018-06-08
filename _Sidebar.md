@@ -5,4 +5,4 @@
   * [API JavaDocs](https://spoofzu.github.io/DeepViolet/)
   * [Development Rules & Guidelines](https://github.com/spoofzu/DeepViolet/wiki/Development-Rules-&-Guidelines)
 * [Features](Features)
-* [Frequently Asked Questions](FAQ)
+* [Frequently Asked Questions](Frequently Asked Questions)
