@@ -23,17 +23,19 @@ if(condition)
 }
 ```
 
-Any pull requests based purely upon these coding style preferences will be rejected.  If you are submitting new code you are allowed to choose a style that works for you.  Anyone making changes to your code can adopt their own coding style.  However, developers are not allowed to reformat code in other areas just because they don't like others coding styles.  The reason these pull requests will be rejected is two part, 1) if your not contributing you don't get to dictate coding style preferences to others, 2) it significantly increases the time it takes to review pull requests and adds no value to the project.
+Any pull requests based purely upon these coding style preferences will be rejected.  If you are submitting new code you are allowed to choose a style that works for you.  Anyone making changes to your code can adopt their own coding style.  However, developers are not allowed to reformat code in other areas just because they don't like the coding styles of others.
 
 ## R30 Ease of use is key
 
-Any improvements must not introduce needless complexity
+Deliveries that introduce needless complexity will be rejected.
 
 ## R40 Only check in a consistent set of changes
 
-They don't have to fully implement new functionality, but they must not break existing functionality.
+Your improvements/changes don't have to fully implement new functionality your including but the changes must not break existing functionality.
 
 ## R50 Improvements include corresponding unit tests
+
+It's difficult to be entirely comprehensive given the type of project this is but where it's possible to implement practical unit tests please include them in your updates.
 
 ## R60 Equitable licensing
 
