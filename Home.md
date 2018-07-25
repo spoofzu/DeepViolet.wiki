@@ -4,15 +4,8 @@ DeepViolet is a TLS/SSL scanning API written in Java. The API is used to scan HT
 
 ## How do I include DeepViolet API in my projects?
 
-DeepViolet is deployed in Maven Central repository.  Include the following dependency in your pom.xml,
+DeepViolet is deployed in Maven Central repository.  The primary [DeepViolet project](https://github.com/spoofzu/DeepViolet/) page provides Maven dependency information you can copy/paste into your pom.xml.
 
-```xml
-<dependency>
-  <groupId>com.github.spoofzu</groupId>
-  <artifactId>DeepViolet</artifactId>
-  <version>5.1.10-SNAPSHOT</version>
-</dependency>
-```
 ## How is DeepViolet helpful?
 
 Already great tools exist today for TLS/SSL scanning like, [Qualys Labs](https://www.ssllabs.com/ssltest/index.html), [Mozilla Observatory](https://observatory.mozilla.org/), [OpenSSL](https://www.openssl.org/). Why do I care about DeepViolet? A valid question and one I asked myself. Originally, DeepViolet was written as an educational tool. A tool to learn TLS/SSL protocols and some of the issues around recent attack trends better. The goal was not to develop a TLS/SSL scanner and compete with existing powerful tools. However, it turns out there are few choices for easy to use open source Java TLS/SSL scanning APIs. What better way to learn TLS/SSL and provide other scanning projects with a Java friendly API scanning solution - the DeepViolet project was born.
